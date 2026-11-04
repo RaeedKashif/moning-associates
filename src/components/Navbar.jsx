@@ -38,6 +38,7 @@ const PROPERTY_MENUS = [
 const links = [
   { href: '#/',          label: 'Home',         home: true    },
   { href: '#services',   label: 'Services',     anchor: true  },
+  { href: '#/about',     label: 'About',        anchor: false },
   ...PROPERTY_MENUS,
   { href: '#/blogs',     label: 'All Blogs',    anchor: false },
 ];

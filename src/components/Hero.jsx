@@ -23,15 +23,14 @@ export default function Hero() {
           <span className="w-10 h-px bg-gradient-to-r from-gold to-transparent" />
           <span className="text-[0.7rem] font-semibold tracking-[0.32em]
                            uppercase text-gold">
-            Dallas–Fort Worth · Luxury Realty
+            Moning &amp; Associates · Dallas–Fort Worth
           </span>
         </div>
 
-        <h1 className="relative font-serif text-white font-semibold leading-[1.02]
-                       text-[clamp(2.2rem,4.6vw,4.6rem)] animate-fadeUp [animation-delay:0.1s]">
-          Turning Your
-          <span className="block italic gold-foil">Dreams into</span>
-          Addresses.
+        <h1 className="relative font-serif text-white font-semibold leading-[1.05]
+                       text-[clamp(2.2rem,4.6vw,4.4rem)] animate-fadeUp [animation-delay:0.1s]">
+          Buy, sell, or invest in
+          <span className="block italic gold-foil">DFW real estate.</span>
         </h1>
 
         <div className="relative royal-divider mt-6 mb-2 animate-fadeUp [animation-delay:0.15s] justify-start">
@@ -42,10 +41,10 @@ export default function Hero() {
 
         <p className="relative mt-2 text-white/70 max-w-xl text-[clamp(0.95rem,1.4vw,1.05rem)]
                       leading-[1.85] animate-fadeUp [animation-delay:0.2s]">
-          For almost twenty years, Steven Moning has been guiding families, first-time
-          buyers, and seasoned investors through every twist of the DFW market — the good
-          years and the rough ones. What you get is plain English, honest comps, and an
-          agent who actually answers his phone when you call.
+          Moning &amp; Associates is a six-person real estate team brokered by eXp Realty.
+          We help people buy and sell homes, and we work bank-owned (REO) properties,
+          investor deals, land, luxury homes, and off-market sales across Dallas–Fort Worth.
+          Tell us what you're trying to do and we'll get back to you within one business day.
         </p>
 
         <div className="relative mt-10 flex flex-wrap items-center gap-4
@@ -55,7 +54,7 @@ export default function Hero() {
             <span className="w-5 h-5 rounded-full bg-black/10 grid place-items-center
                              text-xs">&rarr;</span>
           </a>
-          <a href="#services" className="btn-ghost">View Services</a>
+          <a href="#/properties" className="btn-ghost">See Listings</a>
         </div>
 
         <div className="relative mt-10 sm:mt-14 grid grid-cols-3 sm:flex sm:flex-wrap sm:items-center
@@ -156,10 +155,11 @@ export default function Hero() {
               <p className="text-gold text-[0.7rem] md:text-sm mt-0.5 font-medium tracking-wider">
                 REALTOR&reg; &middot; Brokered by eXp Realty
               </p>
-              <div className="text-white/40 text-[0.65rem] tracking-[0.22em]
-                              uppercase mt-3 hidden md:block">
-                Licensed Since 2006
-              </div>
+              <a href="#/about"
+                 className="text-white/60 hover:text-gold text-[0.65rem] tracking-[0.22em]
+                            uppercase mt-3 hidden md:inline-block transition-colors">
+                Meet Steven &rarr;
+              </a>
             </div>
           </div>
         </div>

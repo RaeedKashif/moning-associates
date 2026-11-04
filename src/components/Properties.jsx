@@ -467,6 +467,15 @@ export default function Properties({
           {paginated && (
             <Pagination page={safePage} pageCount={pageCount} onChange={goToPage} />
           )}
+
+          {limit && matching.length > visible.length && (
+            <div className="relative mt-10 text-center">
+              <a href={listingHref(type, channel)} className="btn-gold inline-flex">
+                See all {matching.length} properties
+                <span className="w-5 h-5 rounded-full bg-black/10 grid place-items-center text-xs">&rarr;</span>
+              </a>
+            </div>
+          )}
         </>
       )}
     </section>

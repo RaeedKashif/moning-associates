@@ -1,6 +1,6 @@
 const links = [
   { href: '#services',   label: 'Services' },
-  { href: '#about',      label: 'About' },
+  { href: '#/about',     label: 'About' },
   { href: '#team',       label: 'Team' },
   { href: '#/buyers',    label: 'Buyers' },
   { href: '#/sellers',   label: 'Sellers' },
